@@ -1,0 +1,6 @@
+interface:
+  display_name: "In your own words · 先复述再动手"
+  short_description: "动手前先复述你的目标和完成标准，等你确认"
+  default_prompt: "用 $in-your-own-words 先复述一下你对下面这个任务的理解，等我确认后再开始："
+policy:
+  allow_implicit_invocation: false

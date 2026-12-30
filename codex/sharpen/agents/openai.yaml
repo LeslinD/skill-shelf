@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sharpen · 把任务做深"
+  short_description: "说明专家会怎么做、从哪些原始材料入手、怎么验证，再重写提示词"
+  default_prompt: "用 $sharpen 帮我把下面这个任务做深一点，再给我一版改写后的提示词："
+policy:
+  allow_implicit_invocation: false

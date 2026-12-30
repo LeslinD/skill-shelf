@@ -1,0 +1,6 @@
+interface:
+  display_name: "Reframe · 把问题说准"
+  short_description: "结合你的原话与实际材料，厘清研究或工程目标，重写可直接使用的提示词"
+  default_prompt: "用 $reframe 帮我看上一条请求，指出最可能导致误解的一处，先和我确认一个关键选择，再给我一版可以直接使用的提示词。"
+policy:
+  allow_implicit_invocation: false
